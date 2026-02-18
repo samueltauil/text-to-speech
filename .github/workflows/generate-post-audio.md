@@ -18,6 +18,8 @@ concurrency:
 tools:
   github:
     toolsets: [default]
+env:
+  ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
 secrets:
   ELEVENLABS_API_KEY:
     value: ${{ secrets.ELEVENLABS_API_KEY }}

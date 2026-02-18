@@ -21,7 +21,7 @@
 #
 # Generates audio from blog posts using the ElevenLabs Text-to-Speech API. Cleans post content (removes frontmatter, code blocks, and non-audio elements) before converting to speech.
 #
-# frontmatter-hash: e713cbfa825c52fe6b55cd92b44ec849adc51799b16f39dd1e53efc1438253e8
+# frontmatter-hash: 4bdfa666d0cd1a56ad43df5ad2758b08cf090d8bad6a6e976de853aa0b356db0
 
 name: "Blog Post Audio Generator"
 "on":
@@ -39,6 +39,9 @@ concurrency:
   group: generate-post-audio
 
 run-name: "Blog Post Audio Generator"
+
+env:
+  ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
 
 jobs:
   activation:
